@@ -185,6 +185,7 @@
         if (!menu) return;
         clearTimeout(menuTimer);       // re-opening mid-close keeps the same element
         menu.hidden = false;
+        menu.style.setProperty('--menu-top', header ? Math.max(0, header.getBoundingClientRect().top) + 'px' : '0px');   // the promo bar may still push the header down
         void menu.offsetWidth;         // commit the closed state so the reveal always runs
         requestAnimationFrame(() => menu.classList.add('is-open'));
         openBtn.setAttribute('aria-expanded', 'true');

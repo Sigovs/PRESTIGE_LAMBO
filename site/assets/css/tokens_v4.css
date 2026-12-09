@@ -297,7 +297,7 @@
         --sc-mark-fs: min(27vw, 38svh);
         --sc-mark-top: 17svh;
         --sc-mark-right: 2.5%;
-        --sc-thumb-w: clamp(6rem, min(14.7vw, 22svh), 13.25rem);
+        --sc-thumb-w: clamp(6rem, min(12.2vw, 18svh), 11rem);   /* 9 Dec: six models — a little smaller, so the rail breathes */
         --sc-tabs-pad: 0px;
     }
 }

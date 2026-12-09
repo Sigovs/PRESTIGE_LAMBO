@@ -46,9 +46,10 @@
           imagesizes="100vw" fetchpriority="high">
 
     <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.26/dist/lenis.css">
-    <link rel="stylesheet" href="assets/css/tokens_v4.css?v=400">
-    <link rel="stylesheet" href="assets/css/main_v4.css?v=415">
-    <link rel="stylesheet" href="assets/css/menu_models.css?v=7">
+    <link rel="stylesheet" href="assets/css/tokens_v4.css?v=401">
+    <link rel="stylesheet" href="assets/css/main_v4.css?v=417">
+    <link rel="stylesheet" href="assets/css/menu_panes.css?v=1">
+    <link rel="stylesheet" href="assets/css/promo_bar.css?v=8">
 
     <script type="application/ld+json">
     {
@@ -94,6 +95,13 @@
 
 <a class="skip-link" href="#main">Skip to content</a>
 
+<!-- ============================ PROMO BAR (One Pay Lease) ============================
+     Client wording, verbatim; links to the campaign page. Not on one-pay-lease.html. -->
+<a class="promo" href="one-pay-lease.html">
+    <span class="promo__text">One Pay Lease Options for All Models, 12-24 Month Options Available</span>
+    <span class="promo__cta"><span class="promo__more">Learn more</span><svg class="promo__icon" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></span>
+</a>
+
 <!-- ============================ HEADER ============================ -->
 <header class="site-header" data-header>
     <div class="site-header__bar container">
@@ -136,101 +144,92 @@
         <span class="menu__spacer" aria-hidden="true"></span>
     </div>
     <div class="menu__body container">
-        <nav class="menu__cols" aria-label="Site">
-            <div class="menu__col menu__col--models" data-menu-models>
-                <p class="menu__head">Models</p>
-                <ul class="menu__list">
-                    <li class="menu__fam-item">
-                        <button class="menu__link menu__fam" type="button" data-models-fam aria-expanded="false" aria-controls="menu-models-revuelto">Revuelto<svg class="icon menu__fam-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-                        <div class="menu__fam-drop" id="menu-models-revuelto"><ul class="menu__fam-list">
-                            <li><a class="menu__model" href="model-revuelto.html">Revuelto</a></li>
-                            <li><a class="menu__model" href="model-revuelto-sv.html">Revuelto SV</a></li>
-                        </ul></div>
-                    </li>
-                    <li class="menu__fam-item">
-                        <button class="menu__link menu__fam" type="button" data-models-fam aria-expanded="false" aria-controls="menu-models-temerario">Temerario<svg class="icon menu__fam-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-                        <div class="menu__fam-drop" id="menu-models-temerario"><ul class="menu__fam-list">
-                            <li><a class="menu__model" href="model-temerario.html">Temerario</a></li>
-                            <li><a class="menu__model" href="model-temerario-spyder.html">Temerario Spyder</a></li>
-                        </ul></div>
-                    </li>
-                    <li class="menu__fam-item">
-                        <button class="menu__link menu__fam" type="button" data-models-fam aria-expanded="false" aria-controls="menu-models-urus">Urus<svg class="icon menu__fam-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-                        <div class="menu__fam-drop" id="menu-models-urus"><ul class="menu__fam-list">
-                            <li><a class="menu__model" href="model-urus-se.html">Urus SE</a></li>
-                            <li><a class="menu__model" href="model-urus-se-performante.html">Urus SE Performante</a></li>
-                            <li><a class="menu__model" href="model-urus.html">Urus</a></li>
-                            <li><a class="menu__model" href="model-urus-s.html">Urus S</a></li>
-                            <li><a class="menu__model" href="model-urus-performante.html">Urus Performante</a></li>
-                        </ul></div>
-                    </li>
-                    <li class="menu__fam-item">
-                        <button class="menu__link menu__fam" type="button" data-models-fam aria-expanded="false" aria-controls="menu-models-huracan">Huracán<svg class="icon menu__fam-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-                        <div class="menu__fam-drop" id="menu-models-huracan"><ul class="menu__fam-list">
-                            <li><a class="menu__model" href="model-huracan.html">Huracán</a></li>
-                            <li><a class="menu__model" href="model-huracan-sterrato.html">Huracán Sterrato</a></li>
-                            <li><a class="menu__model" href="model-huracan-tecnica.html">Huracán Tecnica</a></li>
-                            <li><a class="menu__model" href="model-huracan-sto.html">Huracán STO</a></li>
-                            <li><a class="menu__model" href="model-huracan-evo-spyder.html">Huracán EVO Spyder</a></li>
-                        </ul></div>
-                    </li>
-                    <li class="menu__fam-item">
-                        <button class="menu__link menu__fam" type="button" data-models-fam aria-expanded="false" aria-controls="menu-models-aventador">Aventador<svg class="icon menu__fam-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-                        <div class="menu__fam-drop" id="menu-models-aventador"><ul class="menu__fam-list">
-                            <li><a class="menu__model" href="model-aventador.html">Aventador</a></li>
-                        </ul></div>
-                    </li>
-                    <li class="menu__fam-item">
-                        <button class="menu__link menu__fam" type="button" data-models-fam aria-expanded="false" aria-controls="menu-models-limited">Limited Series<svg class="icon menu__fam-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-                        <div class="menu__fam-drop" id="menu-models-limited"><ul class="menu__fam-list">
-                            <li><a class="menu__model" href="model-limited-series.html">Limited Series</a></li>
-                            <li><a class="menu__model" href="model-countach-lpi-800-4.html">Countach LPI 800-4</a></li>
-                        </ul></div>
-                    </li>
-                    <li class="menu__fam-item">
-                        <button class="menu__link menu__fam" type="button" data-models-fam aria-expanded="false" aria-controls="menu-models-concept">Concept<svg class="icon menu__fam-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-                        <div class="menu__fam-drop" id="menu-models-concept"><ul class="menu__fam-list">
-                            <li><a class="menu__model" href="model-concept.html">Concept</a></li>
-                            <li><a class="menu__model" href="model-lanzador.html">Lanzador</a></li>
-                        </ul></div>
-                    </li>
-                    <li class="menu__fam-item">
-                        <button class="menu__link menu__fam" type="button" data-models-fam aria-expanded="false" aria-controls="menu-models-marine">Marine<svg class="icon menu__fam-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-                        <div class="menu__fam-drop" id="menu-models-marine"><ul class="menu__fam-list">
-                            <li><a class="menu__model" href="tecnomar63.html">Tecnomar for Lamborghini 63</a></li>
-                        </ul></div>
-                    </li>
+        <!-- 9 Dec 2026 (Alex): the menu made 1:1 with the live lamborghinimiami.com (AAN's two-panel menu,
+             aan-nav-panes.js / style.css .lm-panes, captured 9 Dec): sections on the left, the chosen section's
+             links on the right (hover or click); under 768 a drill-down with Back. Same items, order and labels
+             as live; links point to our own pages where the mock-up has one, otherwise to the live URL. -->
+        <nav class="panes" aria-label="Site" data-panes>
+            <div class="panes__rail">
+                <ul class="panes__secs">
+                <li><button class="panes__sec" type="button" aria-expanded="false" aria-controls="panes-1"><span>Models</span><svg class="panes__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button></li>
+                <li><button class="panes__sec" type="button" aria-expanded="false" aria-controls="panes-2"><span>Inventory</span><svg class="panes__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button></li>
+                <li><button class="panes__sec" type="button" aria-expanded="false" aria-controls="panes-3"><span>Digital Showroom</span><svg class="panes__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button></li>
+                <li><button class="panes__sec" type="button" aria-expanded="false" aria-controls="panes-4"><span>Service</span><svg class="panes__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button></li>
+                <li><button class="panes__sec" type="button" aria-expanded="false" aria-controls="panes-5"><span>About Us</span><svg class="panes__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></button></li>
+                </ul>
+                <ul class="panes__extra">
+                    <li><a href="index_v4.html" aria-current="page">Home</a></li>
+                    <li><a href="https://www.prestigeimports.store/lamborghini" target="_blank" rel="noopener">Boutique</a></li>
                 </ul>
             </div>
-            <div class="menu__col">
-                <p class="menu__head">Vehicles</p>
-                <ul class="menu__list">
-                    <li><a class="menu__link" href="#new" data-menu-link>New inventory</a></li>
-                    <li><a class="menu__link" href="#pre-owned" data-menu-link>Pre-owned inventory</a></li>
-                    <li><a class="menu__link" href="srp.html">All Lamborghini inventory</a></li>
-                    <li><a class="menu__link" href="https://www.lamborghini.com/en-en/models/pre-owned" rel="noopener">Selezione Lamborghini <svg class="icon icon--sm" aria-hidden="true"><use href="#i-external"/></svg></a></li>
+            <div class="panes__stage">
+            <section class="panes__pane" id="panes-1" aria-label="Models" hidden>
+                <div class="panes__head"><button class="panes__back" type="button"><svg class="panes__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 6-6 6 6 6"/></svg><span>Back</span></button><p class="panes__title">Models</p></div>
+                <ul class="panes__lead">
+                    <li><a href="model-temerario.html">Temerario</a></li>
+                    <li><a href="model-temerario-spyder.html">Temerario Spyder</a></li><!-- 9 Dec 2026 (Kirsten): the Spyder as a model of the range; not yet on live -->
+                    <li><a href="model-revuelto.html">Revuelto</a></li>
+                    <li><a href="model-aventador.html">Aventador</a></li>
                 </ul>
-            </div>
-            <div class="menu__col">
-                <p class="menu__head">Ownership</p>
-                <ul class="menu__list">
-                    <li><a class="menu__link" href="ad-personam.html" data-menu-link>Ad Personam</a></li>
-                    <li><a class="menu__link" href="service.html">Service</a></li>
-                    <li><a class="menu__link" href="schedule-service.html">Schedule service</a></li>
-                    <li><a class="menu__link" href="order-parts.html">Order parts</a></li>
-                    <li><a class="menu__link" href="collision-center.html">Collision center</a></li>
+                <ul class="panes__list panes__fams">
+                    <li class="panes__fam"><a class="panes__fam-head" href="model-huracan.html">Huracán</a><ul class="panes__fam-list">
+                        <li><a href="model-huracan-sterrato.html">Huracán Sterrato</a></li>
+                        <li><a href="model-huracan-tecnica.html">Huracán Tecnica</a></li>
+                        <li><a href="model-huracan-sto.html">Huracán STO</a></li>
+                        <li><a href="model-huracan-evo-spyder.html">Huracán EVO Spyder</a></li>
+                    </ul></li>
+                    <li class="panes__fam"><a class="panes__fam-head" href="model-urus.html">Urus</a><ul class="panes__fam-list">
+                        <li><a href="model-urus-se.html">Urus SE</a></li>
+                        <li><a href="model-urus-s.html">Urus S</a></li>
+                        <li><a href="model-urus-performante.html">Urus Performante</a></li>
+                    </ul></li>
+                    <li class="panes__fam"><a class="panes__fam-head" href="https://www.prestigemarine.co/" target="_blank" rel="noopener">Marine</a><ul class="panes__fam-list">
+                        <li><a href="tecnomar63.html">Lamborghini Miami presents Tecnomar for Lamborghini 63</a></li>
+                    </ul></li>
+                    <li class="panes__fam"><a class="panes__fam-head" href="model-limited-series.html">Limited Series</a><ul class="panes__fam-list">
+                        <li><a href="model-countach-lpi-800-4.html">Countach LPI 800-4</a></li>
+                    </ul></li>
+                    <li class="panes__fam"><a class="panes__fam-head" href="model-concept.html">Concept</a><ul class="panes__fam-list">
+                        <li><a href="model-lanzador.html">Lanzador</a></li>
+                    </ul></li>
                 </ul>
-            </div>
-            <div class="menu__col">
-                <p class="menu__head">Dealership</p>
-                <ul class="menu__list">
-                    <li><a class="menu__link" href="about.html">About us</a></li>
-                    <li><a class="menu__link" href="lifestyle.html">Lifestyle</a></li>
-                    <li><a class="menu__link" href="our-story.html">Our story</a></li>
-                    <li><a class="menu__link" href="#visit" data-menu-link>Visit &amp; hours</a></li>
-                    <li><a class="menu__link" href="careers.html">Careers</a></li>
-                    <li><a class="menu__link" href="contact.html">Contact</a></li>
+            </section>
+            <section class="panes__pane" id="panes-2" aria-label="Inventory" hidden>
+                <div class="panes__head"><button class="panes__back" type="button"><svg class="panes__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 6-6 6 6 6"/></svg><span>Back</span></button><p class="panes__title">Inventory</p></div>
+                <ul class="panes__list">
+                    <li><a href="srp.html">Lamborghini</a></li>
+                    <li><a href="#pre-owned" data-menu-link>Other Brands</a></li>
                 </ul>
+            </section>
+            <section class="panes__pane" id="panes-3" aria-label="Digital Showroom" hidden>
+                <div class="panes__head"><button class="panes__back" type="button"><svg class="panes__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 6-6 6 6 6"/></svg><span>Back</span></button><p class="panes__title">Digital Showroom</p></div>
+                <ul class="panes__list">
+                    <li><a href="https://shop.lamborghinimiami.com/inventory/used" target="_blank" rel="noopener">Shop All Models</a></li>
+                    <li><a href="https://shop.lamborghinimiami.com/how_it_works" target="_blank" rel="noopener">How It Works</a></li>
+                </ul>
+            </section>
+            <section class="panes__pane" id="panes-4" aria-label="Service" hidden>
+                <div class="panes__head"><button class="panes__back" type="button"><svg class="panes__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 6-6 6 6 6"/></svg><span>Back</span></button><p class="panes__title">Service</p></div>
+                <ul class="panes__list">
+                    <li><a href="service.html">Our Services</a></li>
+                    <li><a href="collision-center.html">Certified Collision Repair Center</a></li>
+                    <li><a href="schedule-service.html">Schedule Service</a></li>
+                    <li><a href="order-parts.html">Order Parts</a></li>
+                    <li><a href="https://www.lamborghinimiami.com/car-coupons-miami-fl/">Service and Parts Specials</a></li>
+                </ul>
+            </section>
+            <section class="panes__pane" id="panes-5" aria-label="About Us" hidden>
+                <div class="panes__head"><button class="panes__back" type="button"><svg class="panes__chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 6-6 6 6 6"/></svg><span>Back</span></button><p class="panes__title">About Us</p></div>
+                <ul class="panes__list">
+                    <li><a href="about.html">Our Dealership</a></li>
+                    <li><a href="our-story.html">Our Story</a></li>
+                    <li><a href="https://www.lamborghinimiami.com/lamborghini-miami-dealership-customer-reviews/">Testimonials</a></li>
+                    <li><a href="careers.html">Employment</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="https://www.lamborghinimiami.com/blog/">Our Blog</a></li>
+                    <li><a href="https://www.lamborghini.com/en-en/club-form/US" target="_blank" rel="noopener">Join the Club</a></li>
+                </ul>
+            </section>
             </div>
         </nav>
         <dl class="menu__contact">
@@ -286,7 +285,7 @@
             <div class="hero__scrim" aria-hidden="true"></div>
         </div>
         </article>
-        <article class="hero__slide hero__slide--model hero__slide--spyder hero__slide--bleed" data-slide aria-roledescription="slide" aria-label="2 of 10: Temerario Spyder" id="hero-slide-2">
+        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--spyder hero__slide--bleed" data-slide data-hold="6800" aria-roledescription="slide" aria-label="2 of 10: Temerario Spyder" id="hero-slide-2">
             <div class="hero__inner container">
                 <div class="hero__group">
                     <div class="hero__copy">
@@ -299,12 +298,20 @@
                         <a class="btn btn--secondary" href="model-temerario-spyder.html#inquire"><span>Inquire</span><svg class="icon btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                     </div>
                 </div>
-                <!-- 20 Nov 2026 (Kirsten): the new Temerario Spyder, Alex's frame (_tools/add-spyder-slide.py).
-                     Phones show the whole 16:9 frame above the copy. Claim and figures as on the model page. -->
-                <picture class="hero__media">
-                    <source type="image/webp" data-srcset="assets/img/slide-temerario-spyder-1920.webp 1920w, assets/img/slide-temerario-spyder-1280.webp 1280w" sizes="100vw">
-                    <img class="hero__img" data-src="assets/img/slide-temerario-spyder-1920.jpg" data-srcset="assets/img/slide-temerario-spyder-1920.jpg 1920w, assets/img/slide-temerario-spyder-1280.jpg 1280w" sizes="100vw" width="1920" height="1080" decoding="async" alt="A blue Lamborghini Temerario Spyder, roof open, in side profile in a blue studio.">
-                </picture>
+                <!-- 9 Dec 2026 (client): the Spyder as its own product, in Lamborghini's "Unfiltered Performance" campaign look.
+                     Lamborghini's official film (youtube.com/watch?v=szuRmkMNkXA, 19 Nov 2026), 6.8 s loop of the retractable
+                     hardtop: the blades rise, the roof folds over the cabin, then the car open on the road (no people in close-up,
+                     no legal line). 2.39:1 letterbox in the file; desktop 16:9 and phone 800:943 crops per shot
+                     (_tools/encode-spyder-film.py). Claim and figures as on the model page. -->
+                <div class="hero__media">
+                    <picture>
+                        <source media="(max-width: 1199.98px) and (orientation: portrait)" data-srcset="assets/video/temerario-spyder-poster-m.webp">
+                        <img class="hero__img hero__poster" data-src="assets/video/temerario-spyder-poster-d.webp" width="1920" height="1080" decoding="async"
+                             alt="The Lamborghini Temerario Spyder, roof open, on a coastal road.">
+                    </picture>
+                    <video class="hero__img hero__video" muted playsinline loop preload="none" aria-hidden="true" data-hero-video
+                           data-src-d="assets/video/temerario-spyder-loop-d.mp4" data-src-m="assets/video/temerario-spyder-loop-m.mp4"></video>
+                </div>
                 <div class="hero__scrim" aria-hidden="true"></div>
             </div>
         </article>
@@ -413,19 +420,18 @@
                 <div class="hero__scrim" aria-hidden="true"></div>
             </div>
         </article>
-        <!-- v4 (22 Oct, client): slide 06 is Lamborghini Financial Services, not the Revuelto. Copy is ours from the
-             client's brief (one-pay lease, 12-24 months, "and more with LFS"); no LFS terms, rates or creative have been
-             supplied. INTERIM background: Alex's yellow Revuelto profile stays until LFS art arrives. -->
+        <!-- v4 (22 Oct, client): slide 06 is Lamborghini Financial Services, not the Revuelto. 9 Dec: the wording
+             is Lamborghini's approved one ("12-24 Months Single Pay"), and the slide leads to the One Pay Lease page. INTERIM background: Alex's yellow Revuelto profile stays until LFS art arrives. -->
         <article class="hero__slide hero__slide--model hero__slide--lfs hero__slide--bleed" data-slide aria-roledescription="slide" aria-label="7 of 10: Lamborghini Financial Services" id="hero-slide-7">
             <div class="hero__inner container">
                 <div class="hero__group">
                     <div class="hero__copy">
                         <p class="hero__eyelet t-eyelet" data-hero-line style="--i:0">Lamborghini Financial Services</p>
-                        <h2 class="hero__title hero__title--claim t-display-xl"><span class="hero__line" data-hero-line style="--i:1">Lease it</span> <span class="hero__line" data-hero-line style="--i:2">your way</span></h2>
-                        <p class="hero__place hero__figures" data-hero-line style="--i:3">One-pay lease options, 12 to 24 months, and more with LFS.</p>
+                        <h2 class="hero__title hero__title--claim t-display-xl"><span class="hero__line" data-hero-line style="--i:1">One Pay</span> <span class="hero__line" data-hero-line style="--i:2">Lease</span></h2>
+                        <p class="hero__place hero__figures" data-hero-line style="--i:3">12-24 Months Single Pay</p>
                     </div>
                     <div class="hero__actions" data-hero-line style="--i:4">
-                        <a class="btn btn--primary" href="contact.html#inquire"><span>Get your lease quote</span><svg class="icon btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                        <a class="btn btn--primary" href="one-pay-lease.html"><span>Get your lease quote</span><svg class="icon btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                         <a class="btn btn--secondary" href="tel:+18332905147"><span>Call sales</span><svg class="icon btn__icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
                     </div>
                 </div>
@@ -553,7 +559,7 @@
      front three-quarter car (MODELS/NEW MODELS, _tools/process-showcase.py), its name as
      a pale watermark behind it, and a thumbnail switcher. One screen tall (100svh).
      Without JS: model 1 stands alone and the thumbnails link to lamborghini.com. -->
-<div class="showcase-pin" id="range" data-showcase-pin style="--sc-n:5">
+<div class="showcase-pin" id="range" data-showcase-pin style="--sc-n:6">
 <section class="showcase" aria-labelledby="range-title" data-showcase>
     <div class="container showcase__inner">
         <h2 class="t-eyelet showcase__eyelet" id="range-title">The Lamborghini range</h2>
@@ -562,6 +568,7 @@
                 <span class="showcase__mark is-active" data-mark>Revuelto</span>
                 <span class="showcase__mark" data-mark style="--mk:0.62">Revuelto SV</span>
                 <span class="showcase__mark" data-mark style="--mk:0.86">Temerario</span>
+                <span class="showcase__mark" data-mark style="--mk:0.86">Spyder</span>
                 <span class="showcase__mark" data-mark>Urus SE</span>
                 <span class="showcase__mark" data-mark style="--mk:0.68">Performante</span>
             </div>
@@ -635,6 +642,34 @@
                     </div>
                 </figure>
             </article>
+            <!-- 9 Dec 2026 (client): the Temerario Spyder as a model of the range, not a stand-in. lamborghini.com's own
+                 transparent front three-quarter (roof open) at the coupe's scale and base (_tools/process-spyder-range-art.py);
+                 claim and figures as on lamborghini.com, in US units; the roof as the one extra fact. No stock yet, so the
+                 quiet action is Inquire rather than inventory. -->
+            <article class="showcase__panel" id="range-panel-temerario-spyder" data-panel hidden style="--cy:0.551; --bx:0.858; --k:0.9">
+                <div class="showcase__text">
+                    <h3 class="showcase__name" data-sc-line style="--i:0">Temerario Spyder</h3>
+                    <p class="showcase__claim" data-sc-line style="--i:1">Unfiltered Performance</p>
+                    <dl class="showcase__facts" data-sc-line style="--i:2">
+                        <div><dt class="visually-hidden">Max power (combined ICE+EE)</dt><dd>907 hp</dd></div>
+                        <div><dt class="visually-hidden">Top speed</dt><dd>213 mph</dd></div>
+                        <div><dt>0–62 mph</dt><dd>2.8 s</dd></div>
+                        <div><dt class="visually-hidden">Roof</dt><dd>Retractable hardtop</dd></div>
+                    </dl>
+                    <div class="showcase__actions" data-sc-line style="--i:3">
+                        <a class="btn btn--tertiary showcase__cta showcase__cta--primary" href="model-temerario-spyder.html"><span>Explore model</span><svg class="icon btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                        <a class="btn btn--tertiary showcase__cta showcase__cta--quiet" href="model-temerario-spyder.html#inquire"><span>Inquire</span></a>
+                    </div>
+                </div>
+                <figure class="showcase__media">
+                    <div class="showcase__drive">
+                        <picture>
+                            <source type="image/webp" srcset="assets/img/showcase-temerario-spyder-800.webp 800w, assets/img/showcase-temerario-spyder-1200.webp 1200w, assets/img/showcase-temerario-spyder-1830.webp 1830w" sizes="(min-width: 1024px) 66vw, 100vw">
+                            <img class="showcase__car" src="assets/img/showcase-temerario-spyder-800.png" width="1830" height="863" loading="lazy" decoding="async" alt="Lamborghini Temerario Spyder in light blue, roof open, front three-quarter view, its hexagonal daytime lights lit.">
+                        </picture>
+                    </div>
+                </figure>
+            </article>
             <article class="showcase__panel" id="range-panel-urus-se" data-panel hidden style="--cy:0.448; --bx:0.852; --k:1">
                 <div class="showcase__text">
                     <h3 class="showcase__name" data-sc-line style="--i:0">Urus SE</h3>
@@ -682,59 +717,35 @@
                 </figure>
             </article>
         </div>
-        <!-- v3 (Oct): Temerario Spyder, launching 18 Nov 2026 (client). Held in a template: main_v3.js puts the
-             mark, panel and tab after the Temerario's on or after data-launch once data-ready="yes" is added,
-             or at any time with ?spyder=1. Until Lamborghini publishes Spyder art and figures, it borrows the
-             Temerario art and shows no figures. -->
-        <template data-range-soon data-after="temerario" data-launch="2026-11-18">
-            <span class="showcase__mark" data-mark style="--mk:0.86">Spyder</span>
-            <article class="showcase__panel" id="range-panel-temerario-spyder" data-panel hidden style="--cy:0.551; --bx:0.858; --k:0.9">
-                <div class="showcase__text">
-                    <h3 class="showcase__name" data-sc-line style="--i:0">Temerario Spyder</h3>
-                    <p class="showcase__claim" data-sc-line style="--i:1">Arriving 18 November</p>
-                    <div class="showcase__actions" data-sc-line style="--i:3">
-                        <a class="btn btn--tertiary showcase__cta showcase__cta--primary" href="contact.html"><span>Register interest</span><svg class="icon btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                    </div>
-                </div>
-                <figure class="showcase__media">
-                    <div class="showcase__drive">
-                        <picture>
-                            <source type="image/webp" srcset="assets/img/showcase-temerario-800.webp 800w, assets/img/showcase-temerario-1200.webp 1200w, assets/img/showcase-temerario-1830.webp 1830w" sizes="(min-width: 1024px) 66vw, 100vw">
-                            <img class="showcase__car" src="assets/img/showcase-temerario-800.png" width="1830" height="863" loading="lazy" decoding="async" alt="Lamborghini Temerario (stand-in until the Spyder art is published).">
-                        </picture>
-                    </div>
-                </figure>
-            </article>
-            <a class="showcase__tab" href="contact.html" data-tab="0" id="range-tab-temerario-spyder" data-controls="range-panel-temerario-spyder" style="--t:0">
-                <span class="showcase__thumb"><picture><source type="image/webp" srcset="assets/img/model-art-temerario-600.webp 600w, assets/img/model-art-temerario-1200.webp 1200w" sizes="(min-width: 1024px) 200px, 40vw"><img src="assets/img/model-art-temerario-600.png" width="600" height="215" loading="lazy" decoding="async" alt=""></picture></span>
-                <span class="showcase__label">Temerario Spyder</span>
-            </a>
-        </template>
         <nav class="showcase__nav" aria-label="Lamborghini models">
             <div class="showcase__tabs" data-tabs>
                 <a class="showcase__tab is-active" href="model-revuelto.html" data-tab="0" id="range-tab-revuelto" data-controls="range-panel-revuelto" style="--t:0">
-                    <span class="showcase__thumb"><picture><source type="image/webp" srcset="assets/img/model-art-revuelto-600.webp 600w, assets/img/model-art-revuelto-1200.webp 1200w" sizes="(min-width: 1024px) 200px, 40vw"><img src="assets/img/model-art-revuelto-600.png" width="600" height="215" loading="lazy" decoding="async" alt=""></picture></span>
+                    <span class="showcase__thumb"><picture><source type="image/webp" srcset="assets/img/model-art-revuelto-600.webp?v=2 600w, assets/img/model-art-revuelto-1200.webp?v=2 1200w" sizes="(min-width: 1024px) 200px, 40vw"><img src="assets/img/model-art-revuelto-600.png?v=2" width="600" height="215" loading="lazy" decoding="async" alt=""></picture></span>
                     <span class="showcase__label">Revuelto</span>
                 </a>
                 <a class="showcase__tab" href="model-revuelto-sv.html" data-tab="1" id="range-tab-revuelto-sv" data-controls="range-panel-revuelto-sv" style="--t:1">
-                    <span class="showcase__thumb"><picture><source type="image/webp" srcset="assets/img/model-art-revuelto-sv-600.webp 600w, assets/img/model-art-revuelto-sv-1200.webp 1200w" sizes="(min-width: 1024px) 200px, 40vw"><img src="assets/img/model-art-revuelto-sv-600.png" width="600" height="215" loading="lazy" decoding="async" alt=""></picture></span>
+                    <span class="showcase__thumb"><picture><source type="image/webp" srcset="assets/img/model-art-revuelto-sv-600.webp?v=3 600w, assets/img/model-art-revuelto-sv-1200.webp?v=3 1200w" sizes="(min-width: 1024px) 200px, 40vw"><img src="assets/img/model-art-revuelto-sv-600.png?v=3" width="600" height="215" loading="lazy" decoding="async" alt=""></picture></span>
                     <span class="showcase__label">Revuelto SV</span>
                 </a>
                 <a class="showcase__tab" href="model-temerario.html" data-tab="2" id="range-tab-temerario" data-controls="range-panel-temerario" style="--t:2">
                     <span class="showcase__thumb"><picture><source type="image/webp" srcset="assets/img/model-art-temerario-600.webp 600w, assets/img/model-art-temerario-1200.webp 1200w" sizes="(min-width: 1024px) 200px, 40vw"><img src="assets/img/model-art-temerario-600.png" width="600" height="215" loading="lazy" decoding="async" alt=""></picture></span>
                     <span class="showcase__label">Temerario</span>
                 </a>
-                <a class="showcase__tab" href="model-urus-se.html" data-tab="3" id="range-tab-urus-se" data-controls="range-panel-urus-se" style="--t:3">
+                <a class="showcase__tab" href="model-temerario-spyder.html" data-tab="3" id="range-tab-temerario-spyder" data-controls="range-panel-temerario-spyder" style="--t:3">
+                    <span class="showcase__thumb"><picture><source type="image/webp" srcset="assets/img/model-art-temerario-spyder-600.webp 600w, assets/img/model-art-temerario-spyder-1200.webp 1200w" sizes="(min-width: 1024px) 200px, 40vw"><img src="assets/img/model-art-temerario-spyder-600.png" width="600" height="215" loading="lazy" decoding="async" alt=""></picture></span>
+                    <span class="showcase__label">Temerario Spyder</span>
+                </a>
+                <a class="showcase__tab" href="model-urus-se.html" data-tab="4" id="range-tab-urus-se" data-controls="range-panel-urus-se" style="--t:4">
                     <span class="showcase__thumb"><picture><source type="image/webp" srcset="assets/img/model-art-urus-se-600.webp 600w, assets/img/model-art-urus-se-1200.webp 1200w" sizes="(min-width: 1024px) 200px, 40vw"><img src="assets/img/model-art-urus-se-600.png" width="600" height="215" loading="lazy" decoding="async" alt=""></picture></span>
                     <span class="showcase__label">Urus SE</span>
                 </a>
-                <a class="showcase__tab" href="model-urus-se-performante.html" data-tab="4" id="range-tab-urus-se-performante" data-controls="range-panel-urus-se-performante" style="--t:4">
+                <a class="showcase__tab" href="model-urus-se-performante.html" data-tab="5" id="range-tab-urus-se-performante" data-controls="range-panel-urus-se-performante" style="--t:5">
                     <span class="showcase__thumb"><picture><source type="image/webp" srcset="assets/img/model-art-urus-se-performante-600.webp 600w, assets/img/model-art-urus-se-performante-1200.webp 1200w" sizes="(min-width: 1024px) 200px, 40vw"><img src="assets/img/model-art-urus-se-performante-600.png" width="600" height="215" loading="lazy" decoding="async" alt=""></picture></span>
                     <span class="showcase__label">Urus SE Performante</span>
                 </a>
             </div>
             <div class="showcase__ctrl" data-showcase-ctrl>
-                <p class="showcase__count" aria-hidden="true"><span data-count>01</span> / 05</p>
+                <p class="showcase__count" aria-hidden="true"><span data-count>01</span> / 06</p>
                 <span class="showcase__divider" aria-hidden="true"></span>
                 <button class="showcase__arrow" type="button" data-sc-prev aria-label="Previous model"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
                 <button class="showcase__arrow" type="button" data-sc-next aria-label="Next model"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
@@ -1334,7 +1345,7 @@
 </footer>
 
 <script src="https://unpkg.com/lenis@1.3.26/dist/lenis.min.js" defer></script>
-<script src="assets/js/main_v4.js?v=401" defer></script>
-<script src="assets/js/menu_models.js?v=1" defer></script>
+<script src="assets/js/main_v4.js?v=403" defer></script>
+<script src="assets/js/menu_panes.js?v=1" defer></script>
 </body>
 </html>

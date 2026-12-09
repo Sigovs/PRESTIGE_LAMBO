@@ -143,6 +143,9 @@ SETS = {
         ('ext-roof', 'RHT_TemerarioSpyder_02-Exterior-H_Card-ConceptExclusivity-last-optim.jpg', (1200, 800)),
         ('ext-engine', 'exterior_TemerarioSpyder_02-Exterior-H_Card-Engine-last-optim.jpg', (1200, 800)),
         ('ext-rear', 'exterior_TemerarioSpyder_02-Exterior-H_Card-Rear-last-optim.jpg', (1200, 800)),
+        # 9 Dec 2026 (Kirsten: "hard top roof focus points"): lamborghini.com's two Comfort cards become Design cards
+        ('ext-roof-closed', 'lambo-com/TemerarioSpyder_01-Aero-H_Card-Comfort_RoofClosed-last-optim.jpg', (1200, 800)),
+        ('ext-roof-open', 'lambo-com/TemerarioSpyder_01-Aero-H_Card-Comfort_RoofOpened-last-optim.jpg', (1200, 800)),
         ('int-engine', 'powertrain_TemerarioSpyder_00-Mecha-H_Card-GruppoPropulsore-last-optim.jpg', (1200, 800)),
         ('interior', 'interior_Temerario_04-Interior-H_Chapter-Main_Still-B.png', (2400, 1600, 1000)),
         ('interior-p', 'derived_interior-p.jpg', (786,)),
@@ -155,8 +158,10 @@ SETS = {
         ('gallery-5', 'RHT_TemerarioSpyder_02-Exterior-H_Card-ViaggiDinamici-last-optim.jpg', (1600, 900)),
         ('gallery-6', 'meride_1793982796TemerarioSpyder_VideoHeader_HOR_v1-0.jpg', (1600, 900)),
         ('gallery-7', 'gallery_11_13_gallery1-desktop.jpg', (1600, 900)),
-        ('gallery-8', 'aero_TemerarioSpyder_01-Aero-H_Card-Comfort_RoofClosed-last-optim.jpg', (1600, 900)),
+        # 9 Dec 2026: the roof-closed frame is a Design card now; the engine and rear cards move here (1200 wide, never upscaled)
+        ('gallery-8', 'exterior_TemerarioSpyder_02-Exterior-H_Card-Engine-last-optim.jpg', (1600, 900)),
         ('gallery-9', 'alleggerita_TemerarioSpyder_03-Alleggerita-H_Card-EngineBonnet-last-optim.jpg', (1600, 900)),
+        ('gallery-10', 'exterior_TemerarioSpyder_02-Exterior-H_Card-Rear-last-optim.jpg', (1600, 900)),
     ],
 }
 

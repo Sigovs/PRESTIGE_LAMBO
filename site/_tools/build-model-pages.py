@@ -118,9 +118,12 @@ MODELS = [
              numbers_img=('int-engine', 'The Temerario Spyder powertrain, on a dark ground.'),
              exterior=dict(text='In the Temerario Spyder, the architecture, functional surfaces, and aerodynamics give form to a technical and stylistic language immediately identifiable as that of Lamborghini.',
                            wide_alt='An orange Lamborghini Temerario Spyder, roof open, in side profile by the sea at dusk.',
+                           # 9 Dec 2026 (Kirsten: "hard top roof focus points"): all three Design cards are the roof.
+                           # Copy is lamborghini.com's Comfort cards, each on its own picture: the site prints the two
+                           # paragraphs under the opposite titles ("with the top up" under Open roof comfort).
                            cards=[('ext-roof', 'Retractable hardtop roof', 'The first retractable hardtop roof in Lamborghini history.', 'A light-blue Temerario Spyder from above, the cabin open, the roof folded behind the seats.'),
-                                  ('ext-engine', 'Exposed engine', 'The V8 stays on show under the rear deck.', 'The engine cover of a light-blue Temerario Spyder, seen from above.'),
-                                  ('ext-rear', 'Rear view', 'Hexagonal taillights frame the rear.', 'The rear of a light-blue Temerario Spyder, its taillights lit.')]),
+                                  ('ext-roof-closed', 'Closed roof comfort', 'The surfaces of the retractable hardtop roof are optimized to control external aerodynamic flows and limit the noise that filters through into the cabin. With the top up, the Temerario Spyder maintains a high level of aeroacoustic comfort and a quality of travel well-suited to long trips as well as short drives.', 'Airflow drawn over a light-blue Temerario Spyder from above, the roof closed.'),
+                                  ('ext-roof-open', 'Open roof comfort', 'The upper windshield cross member and rear aerodynamic components direct airflows toward the spoiler, reducing turbulence in the cabin. The mobile rear window makes it possible to adjust the aerodynamic protection to suit the height and seating positions of the occupants.', 'Airflow drawn over a light-blue Temerario Spyder from above, the roof open and the seats in view.')]),
              interior=dict(text='Technology, ergonomics, and engagement come together in a cabin engineered around the driver and with the continuity of the driving experience in mind.',
                            main_alt='The Temerario Spyder cockpit in white and black, the roof open.',
                            cards=[('int-neck', 'Neck warmer', 'Set into the seat backs, for driving with the roof open.', 'The Temerario Spyder seats in white, the neck warmer vents in the seat backs.'),
@@ -132,8 +135,9 @@ MODELS = [
                       ('gallery-5', 'A light-blue Temerario Spyder on a circuit at night.'),
                       ('gallery-6', 'The hexagonal lights of a Temerario Spyder in the dark.'),
                       ('gallery-7', 'A blue Temerario Spyder, roof open, front three-quarter view, in a blue studio.'),
-                      ('gallery-8', 'Airflow drawn over a light-blue Temerario Spyder, roof closed.'),
-                      ('gallery-9', 'The carbon-fibre engine cover of the Alleggerita package, on an orange ground.')],
+                      ('gallery-8', 'The engine cover of a light-blue Temerario Spyder, seen from above.'),
+                      ('gallery-9', 'The carbon-fibre engine cover of the Alleggerita package, on an orange ground.'),
+                      ('gallery-10', 'The rear of a light-blue Temerario Spyder, its taillights lit.')],
          )),
     dict(slug='urus-se', name='Urus SE', mark='Urus SE', mk='1',
          claim='Dare to live more',

@@ -1106,14 +1106,16 @@ address { font-style: normal; }
     .showcase__tabs { contain: none; }
     .showcase__tab { justify-items: center; min-width: 0; max-width: 100%; }
     .showcase__label { white-space: normal; text-align: center; text-wrap: balance; }   /* a long name takes two lines in a narrow cell, never clipped */
-    .showcase__ctrl { grid-row: auto; grid-column: 2; align-self: center; margin-bottom: var(--sp-24); }
-    .showcase__count { margin-right: var(--sp-16); }
-    .showcase__divider { margin-right: var(--sp-16); }
+    /* 9 Dec 2026 (Alex): here all six models sit in one row, so the rail needs no counter and
+       no arrows — the thumbs are the control. Arrows stay only on the scrolling phone rail. */
+    .showcase__nav { grid-template-columns: minmax(0, 1fr); }
+    .js .showcase__ctrl { display: none; }
 }
 /* anchor landing / keyboard focus: the text and the thumbs are there at once */
 .js .showcase.is-instant [data-sc-line],
 .js .showcase.is-instant .showcase__tab,
-.js .showcase.is-instant .showcase__ctrl { transition: none !important; }
+.js .showcase.is-instant .showcase__ctrl,
+.js .showcase.is-instant .showcase__arrow { transition: none !important; }
 /* 320: the arrow is decorative, so it gives way and the two CTAs keep one line */
 @media (max-width: 359.98px) {
     .showcase__cta .btn__icon { display: none; }
@@ -1765,12 +1767,14 @@ main section { overflow-x: clip; }
     }
     .js .showcase.is-driving .showcase__drive { will-change: transform, opacity; }
     .js .showcase__tab,
-    .js .showcase__ctrl {
+    .js .showcase__ctrl,
+    .js .showcase__arrow {
         opacity: 0;
         transform: translate3d(var(--hero-in-x), 0, 0);
     }
     .js .showcase.is-in .showcase__tab,
-    .js .showcase.is-in .showcase__ctrl {
+    .js .showcase.is-in .showcase__ctrl,
+    .js .showcase.is-in .showcase__arrow {
         opacity: 1;
         transform: none;
         transition: opacity var(--dur-hero-in) var(--ease-drive),
@@ -1851,8 +1855,8 @@ main section { overflow-x: clip; }
     .js .showcase__panel.is-active .showcase__car { opacity: 1; transition: opacity var(--dur-rm-car) var(--ease-out) !important; transition-delay: var(--dur-rm-out) !important; }
     .js .showcase.is-still .showcase__car { transition: none !important; }
     .js .showcase__mark { transition: opacity var(--dur-rm-car) var(--ease-out) !important; }
-    .js .showcase__tab, .js .showcase__ctrl { opacity: 0; transition: opacity var(--dur-rm-text) var(--ease-out) !important; }
-    .js .showcase.is-in .showcase__tab, .js .showcase.is-in .showcase__ctrl { opacity: 1; }
+    .js .showcase__tab, .js .showcase__ctrl, .js .showcase__arrow { opacity: 0; transition: opacity var(--dur-rm-text) var(--ease-out) !important; }
+    .js .showcase.is-in .showcase__tab, .js .showcase.is-in .showcase__ctrl, .js .showcase.is-in .showcase__arrow { opacity: 1; }
 
     /* menu: panel and backdrop fade 250 ms (no reveal), items fade 200 ms together, no travel */
     .menu, .menu.is-open { transition: background-color var(--dur-rm-menu) var(--ease-out) !important; }
