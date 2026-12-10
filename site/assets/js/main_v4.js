@@ -411,7 +411,12 @@
         const live = heroEl.querySelector('[data-hero-live]');
         let idx = 0, elapsed = 0, last = 0, raf = 0;
         let userPaused = reduceMotion.matches, hovering = false, focusWithin = false, inView = true, filmOpen = false;
-        const holdOf = (i) => +slides[i].dataset.hold || HOLD;   // a film slide holds for one pass of its loop
+        // a film slide holds for one pass of its loop; data-hold-m is the phone loop's length, used once the phone film is loaded
+        const holdOf = (i) => {
+            const s = slides[i], f = s.querySelector('[data-hero-video]');
+            const phone = f && s.dataset.holdM && f.dataset.srcM && f.getAttribute('src') === f.dataset.srcM;
+            return +(phone ? s.dataset.holdM : s.dataset.hold) || HOLD;
+        };
 
         const loadSlide = (s) => s.querySelectorAll('[data-srcset],[data-src]').forEach((el) => {
             if (el.dataset.srcset) { el.srcset = el.dataset.srcset; el.removeAttribute('data-srcset'); }

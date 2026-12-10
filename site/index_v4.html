@@ -285,7 +285,7 @@
             <div class="hero__scrim" aria-hidden="true"></div>
         </div>
         </article>
-        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--spyder hero__slide--bleed" data-slide data-hold="6800" aria-roledescription="slide" aria-label="2 of 10: Temerario Spyder" id="hero-slide-2">
+        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--spyder hero__slide--bleed" data-slide data-hold="10720" data-hold-m="8280" aria-roledescription="slide" aria-label="2 of 10: Temerario Spyder" id="hero-slide-2">
             <div class="hero__inner container">
                 <div class="hero__group">
                     <div class="hero__copy">
@@ -299,10 +299,13 @@
                     </div>
                 </div>
                 <!-- 9 Dec 2026 (client): the Spyder as its own product, in Lamborghini's "Unfiltered Performance" campaign look.
-                     Lamborghini's official film (youtube.com/watch?v=szuRmkMNkXA, 19 Nov 2026), 6.8 s loop of the retractable
-                     hardtop: the blades rise, the roof folds over the cabin, then the car open on the road (no people in close-up,
-                     no legal line). 2.39:1 letterbox in the file; desktop 16:9 and phone 800:943 crops per shot
-                     (_tools/encode-spyder-film.py). Claim and figures as on the model page. -->
+                     Lamborghini's official film (youtube.com/watch?v=szuRmkMNkXA, 19 Nov 2026). 10 Dec: re-cut from the client's
+                     full-HD master (Dropbox), sharper than the YouTube copy and longer. The loop runs 10.7 s on desktop and 8.3 s on
+                     phones. It shows the hardtop (the blades rise, the roof folds over the cabin), then the car: aerial, rear
+                     three-quarter, open on the road, head-on, and turning away at dusk. Phones skip the two widest shots.
+                     All shots are from before 1:23, so they carry no captions and no legal line. The file is a 2.39:1 letterbox;
+                     each shot gets a desktop 16:9 crop and a phone 800:943 crop (_tools/encode-spyder-film.py).
+                     data-hold and data-hold-m are the two loop lengths. Claim and figures as on the model page. -->
                 <div class="hero__media">
                     <picture>
                         <source media="(max-width: 1199.98px) and (orientation: portrait)" data-srcset="assets/video/temerario-spyder-poster-m.webp">
@@ -1345,7 +1348,7 @@
 </footer>
 
 <script src="https://unpkg.com/lenis@1.3.26/dist/lenis.min.js" defer></script>
-<script src="assets/js/main_v4.js?v=403" defer></script>
+<script src="assets/js/main_v4.js?v=404" defer></script>
 <script src="assets/js/menu_panes.js?v=1" defer></script>
 </body>
 </html>
