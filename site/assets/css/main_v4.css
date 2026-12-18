@@ -762,6 +762,7 @@ address { font-style: normal; }
    Urus SE Performante (the night photograph that was slide 5) */
 .hero__slide--rv { --d-pos: 0% 50%; --m-pos: 62%; }
 .hero__slide--lfs { --d-pos: 0% 50%; --m-pos: 62%; }   /* v4: the LFS slide keeps the Revuelto profile as an interim frame */
+.hero__slide--lfs2 { --d-pos: 50% 50%; --m-pos: 50%; }  /* v5 (18 Dec, Kirsten): the One Pay Lease hero image; phones get its portrait cut */
 .hero__slide--usp { --d-pos: 60% 40%; --m-pos: 50%; }
 .hero__slide--sv { background: var(--grey-11); }
 .hero__slide--sv .hero__img.hero__img--art { object-fit: contain; object-position: 50% 62%; -webkit-mask-image: none; mask-image: none; }
