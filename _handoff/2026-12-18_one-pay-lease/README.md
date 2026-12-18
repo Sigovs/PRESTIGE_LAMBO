@@ -1,16 +1,16 @@
 # One Pay Lease: assets for the live site
 
 Mockup (reference for everything below):
-- Home page: https://sigovs.github.io/PRESTIGE_LAMBO/site/index_v5.html (slide 07)
+- Home page: https://sigovs.github.io/PRESTIGE_LAMBO/site/index_v5.html (slide 01)
 - Campaign page: https://sigovs.github.io/PRESTIGE_LAMBO/site/one-pay-lease.html
 
 Wording is Lamborghini-approved. Use it verbatim: no rates, prices, terms or deadlines.
 
 ---
 
-## 01 Home slider, slide 07
+## 01 Home slider, slide 01 (first slide)
 
-The same image as the campaign page hero.
+The same image as the campaign page hero. It is the FIRST slide of the home slider (Kirsten, 18 Dec).
 
 | Use | File |
 |---|---|
@@ -32,7 +32,7 @@ See `preview-desktop-1440.png` and `preview-phone-390.png`.
 
 ## 02 One Pay Lease page
 
-- Hero: the same `lease-hero-*` files as slide 07.
+- Hero: the same `lease-hero-*` files as slide 01.
 - Model cards (`cards/`): Revuelto, Temerario, Urus SE, Urus SE Performante. Each is 800 and 1280 px wide, in jpg and webp.
 
 Copy, top to bottom:

@@ -36,13 +36,13 @@
 
     <!-- Hero preload: separate desktop and mobile frames -->
     <link rel="preload" as="image" type="image/webp" media="(min-width: 1200px), (min-width: 768px) and (orientation: landscape)"
-          imagesrcset="assets/img/hero-dealer-alex-1280.webp 1280w, assets/img/hero-dealer-alex-1920.webp 1920w"
+          imagesrcset="assets/img/lease-hero-1280.webp 1280w, assets/img/lease-hero-1920.webp 1920w"
           imagesizes="100vw" fetchpriority="high">
     <link rel="preload" as="image" type="image/webp" media="(max-width: 767.98px) and (orientation: portrait)"
-          imagesrcset="assets/img/hero-temerario-night-p-750.webp 750w, assets/img/hero-temerario-night-p-1000.webp 1000w, assets/img/hero-temerario-night-p-1400.webp 1400w"
-          imagesizes="165vw" fetchpriority="high">
+          imagesrcset="assets/img/lease-hero-p-786.webp 786w, assets/img/lease-hero-p-1572.webp 1572w"
+          imagesizes="100vw" fetchpriority="high">
     <link rel="preload" as="image" type="image/webp" media="(min-width: 768px) and (max-width: 1199.98px) and (orientation: portrait)"
-          imagesrcset="assets/img/hero-dealer-alex-1280.webp 1280w, assets/img/hero-dealer-alex-1920.webp 1920w"
+          imagesrcset="assets/img/lease-hero-p-786.webp 786w, assets/img/lease-hero-p-1572.webp 1572w"
           imagesizes="100vw" fetchpriority="high">
 
     <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.26/dist/lenis.css">
@@ -249,7 +249,31 @@
      from the right at ~55–60% of frame width. DESIGN_SYSTEM.md §6. -->
 <section class="hero" aria-roledescription="carousel" aria-label="Lamborghini Miami: the dealership" data-hero>
     <div class="hero__slides" data-hero-track>
-        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--opening hero__slide--bleed is-active" data-slide data-hold="8300" aria-roledescription="slide" aria-label="1 of 10: Lamborghini Miami" id="hero-slide-1">
+        <!-- v5 (18 Dec, Kirsten): the One Pay Lease slide is first. v4 (22 Oct, client): slide 06 is Lamborghini Financial Services, not the Revuelto. 9 Dec: the wording
+             is Lamborghini's approved one ("12-24 Months Single Pay"), and the slide leads to the One Pay Lease page. 18 Dec (Kirsten): the slide uses the One Pay Lease page's hero image. -->
+        <article class="hero__slide hero__slide--model hero__slide--lfs2 hero__slide--bleed is-active" data-slide aria-roledescription="slide" aria-label="1 of 10: Lamborghini Financial Services" id="hero-slide-1">
+            <div class="hero__inner container">
+                <div class="hero__group">
+                    <div class="hero__copy">
+                        <p class="hero__eyelet t-eyelet" data-hero-line style="--i:0">Lamborghini Financial Services</p>
+                        <h2 class="hero__title hero__title--claim t-display-xl"><span class="hero__line" data-hero-line style="--i:1">One Pay</span> <span class="hero__line" data-hero-line style="--i:2">Lease</span></h2>
+                        <p class="hero__place hero__figures" data-hero-line style="--i:3">12-24 Months Single Pay</p>
+                    </div>
+                    <div class="hero__actions" data-hero-line style="--i:4">
+                        <a class="btn btn--primary" href="one-pay-lease.html"><span>Get your lease quote</span><svg class="icon btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                        <a class="btn btn--secondary" href="tel:+18332905147"><span>Call sales</span><svg class="icon btn__icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
+                    </div>
+                </div>
+                <picture class="hero__media">
+                    <source media="(max-width: 1199.98px) and (orientation: portrait)" type="image/webp" srcset="assets/img/lease-hero-p-786.webp 786w, assets/img/lease-hero-p-1572.webp 1572w" sizes="100vw">
+                    <source media="(max-width: 1199.98px) and (orientation: portrait)" srcset="assets/img/lease-hero-p-786.jpg 786w, assets/img/lease-hero-p-1572.jpg 1572w" sizes="100vw">
+                    <source type="image/webp" srcset="assets/img/lease-hero-1280.webp 1280w, assets/img/lease-hero-1920.webp 1920w" sizes="100vw">
+                    <img class="hero__img" src="assets/img/lease-hero-1920.jpg" srcset="assets/img/lease-hero-1280.jpg 1280w, assets/img/lease-hero-1920.jpg 1920w" sizes="100vw" width="1920" height="1080" fetchpriority="high" decoding="async" alt="A teal Lamborghini Temerario in profile on Biscayne Bay, the Miami skyline and a palm tree behind it.">
+                </picture>
+                <div class="hero__scrim" aria-hidden="true"></div>
+            </div>
+        </article>
+        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--opening hero__slide--bleed" data-slide data-hold="8300" aria-roledescription="slide" aria-label="2 of 10: Lamborghini Miami" id="hero-slide-2">
         <div class="hero__inner container">
             <div class="hero__group">
                 <div class="hero__copy">
@@ -276,7 +300,7 @@
             <div class="hero__media" data-mass="stage">
                 <picture>
                     <source media="(max-width: 1199.98px) and (orientation: portrait)" srcset="assets/video/grand-opening-poster-m.webp">
-                    <img class="hero__img hero__poster" src="assets/video/grand-opening-poster-d.webp" width="1920" height="1080" fetchpriority="high" decoding="async"
+                    <img class="hero__img hero__poster" src="assets/video/grand-opening-poster-d.webp" width="1920" height="1080" loading="lazy" decoding="async"
                          alt="Lamborghini Miami at night, seen from above: the showroom, its lit bull shield and the cars on the forecourt.">
                 </picture>
                 <video class="hero__img hero__video" muted playsinline loop preload="none" aria-hidden="true" data-hero-video
@@ -285,7 +309,7 @@
             <div class="hero__scrim" aria-hidden="true"></div>
         </div>
         </article>
-        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--spyder hero__slide--bleed" data-slide data-hold="10720" data-hold-m="8280" aria-roledescription="slide" aria-label="2 of 10: Temerario Spyder" id="hero-slide-2">
+        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--spyder hero__slide--bleed" data-slide data-hold="10720" data-hold-m="8280" aria-roledescription="slide" aria-label="3 of 10: Temerario Spyder" id="hero-slide-3">
             <div class="hero__inner container">
                 <div class="hero__group">
                     <div class="hero__copy">
@@ -318,7 +342,7 @@
                 <div class="hero__scrim" aria-hidden="true"></div>
             </div>
         </article>
-        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--bleed" data-slide data-hold="20000" aria-roledescription="slide" aria-label="3 of 10: In the showroom" id="hero-slide-3">
+        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--bleed" data-slide data-hold="20000" aria-roledescription="slide" aria-label="4 of 10: In the showroom" id="hero-slide-4">
             <div class="hero__inner container">
                 <div class="hero__group">
                     <div class="hero__copy">
@@ -346,7 +370,7 @@
                 <div class="hero__scrim" aria-hidden="true"></div>
             </div>
         </article>
-        <article class="hero__slide hero__slide--model hero__slide--temerario hero__slide--full-m hero__slide--bleed" data-slide aria-roledescription="slide" aria-label="4 of 10: Temerario" id="hero-slide-4">
+        <article class="hero__slide hero__slide--model hero__slide--temerario hero__slide--full-m hero__slide--bleed" data-slide aria-roledescription="slide" aria-label="5 of 10: Temerario" id="hero-slide-5">
             <div class="hero__inner container">
                 <div class="hero__group">
                     <div class="hero__copy">
@@ -369,7 +393,7 @@
                 <div class="hero__scrim" aria-hidden="true"></div>
             </div>
         </article>
-        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--service hero__slide--bleed" data-slide data-hold="9100" aria-roledescription="slide" aria-label="5 of 10: Service and parts" id="hero-slide-5">
+        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--service hero__slide--bleed" data-slide data-hold="9100" aria-roledescription="slide" aria-label="6 of 10: Service and parts" id="hero-slide-6">
             <div class="hero__inner container">
                 <div class="hero__group">
                     <div class="hero__copy">
@@ -395,7 +419,7 @@
                 <div class="hero__scrim" aria-hidden="true"></div>
             </div>
         </article>
-        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--prestige hero__slide--bleed" data-slide data-hold="19300" aria-roledescription="slide" aria-label="6 of 10: Prestige Imports" id="hero-slide-6">
+        <article class="hero__slide hero__slide--model hero__slide--film hero__slide--prestige hero__slide--bleed" data-slide data-hold="19300" aria-roledescription="slide" aria-label="7 of 10: Prestige Imports" id="hero-slide-7">
             <div class="hero__inner container">
                 <div class="hero__group">
                     <div class="hero__copy">
@@ -420,30 +444,6 @@
                     <video class="hero__img hero__video" muted playsinline loop preload="none" aria-hidden="true" data-hero-video
                            data-src-d="assets/video/prestige-history-d.mp4" data-src-m="assets/video/prestige-history-m.mp4"></video>
                 </div>
-                <div class="hero__scrim" aria-hidden="true"></div>
-            </div>
-        </article>
-        <!-- v4 (22 Oct, client): slide 06 is Lamborghini Financial Services, not the Revuelto. 9 Dec: the wording
-             is Lamborghini's approved one ("12-24 Months Single Pay"), and the slide leads to the One Pay Lease page. 18 Dec (Kirsten): the slide uses the One Pay Lease page's hero image. -->
-        <article class="hero__slide hero__slide--model hero__slide--lfs2 hero__slide--bleed" data-slide aria-roledescription="slide" aria-label="7 of 10: Lamborghini Financial Services" id="hero-slide-7">
-            <div class="hero__inner container">
-                <div class="hero__group">
-                    <div class="hero__copy">
-                        <p class="hero__eyelet t-eyelet" data-hero-line style="--i:0">Lamborghini Financial Services</p>
-                        <h2 class="hero__title hero__title--claim t-display-xl"><span class="hero__line" data-hero-line style="--i:1">One Pay</span> <span class="hero__line" data-hero-line style="--i:2">Lease</span></h2>
-                        <p class="hero__place hero__figures" data-hero-line style="--i:3">12-24 Months Single Pay</p>
-                    </div>
-                    <div class="hero__actions" data-hero-line style="--i:4">
-                        <a class="btn btn--primary" href="one-pay-lease.html"><span>Get your lease quote</span><svg class="icon btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                        <a class="btn btn--secondary" href="tel:+18332905147"><span>Call sales</span><svg class="icon btn__icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
-                    </div>
-                </div>
-                <picture class="hero__media">
-                    <source media="(max-width: 1199.98px) and (orientation: portrait)" type="image/webp" data-srcset="assets/img/lease-hero-p-786.webp 786w, assets/img/lease-hero-p-1572.webp 1572w" sizes="100vw">
-                    <source media="(max-width: 1199.98px) and (orientation: portrait)" data-srcset="assets/img/lease-hero-p-786.jpg 786w, assets/img/lease-hero-p-1572.jpg 1572w" sizes="100vw">
-                    <source type="image/webp" data-srcset="assets/img/lease-hero-1280.webp 1280w, assets/img/lease-hero-1920.webp 1920w" sizes="100vw">
-                    <img class="hero__img" data-src="assets/img/lease-hero-1920.jpg" data-srcset="assets/img/lease-hero-1280.jpg 1280w, assets/img/lease-hero-1920.jpg 1920w" sizes="100vw" width="1920" height="1080" decoding="async" alt="A teal Lamborghini Temerario in profile on Biscayne Bay, the Miami skyline and a palm tree behind it.">
-                </picture>
                 <div class="hero__scrim" aria-hidden="true"></div>
             </div>
         </article>
@@ -531,13 +531,13 @@
 
     <div class="hero__controls container" data-hero-controls>
         <ol class="hero__dots" role="list">
-                <li><button class="hero__dot" type="button" data-go="0" aria-label="Slide 1 of 10: Lamborghini Miami" aria-current="true"><span class="hero__dot-num">01</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
-                <li><button class="hero__dot" type="button" data-go="1" aria-label="Slide 2 of 10: Temerario Spyder"><span class="hero__dot-num">02</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
-                <li><button class="hero__dot" type="button" data-go="2" aria-label="Slide 3 of 10: In the showroom"><span class="hero__dot-num">03</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
-                <li><button class="hero__dot" type="button" data-go="3" aria-label="Slide 4 of 10: Temerario"><span class="hero__dot-num">04</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
-                <li><button class="hero__dot" type="button" data-go="4" aria-label="Slide 5 of 10: Service and parts"><span class="hero__dot-num">05</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
-                <li><button class="hero__dot" type="button" data-go="5" aria-label="Slide 6 of 10: Prestige Imports"><span class="hero__dot-num">06</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
-                <li><button class="hero__dot" type="button" data-go="6" aria-label="Slide 7 of 10: Lamborghini Financial Services"><span class="hero__dot-num">07</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
+                <li><button class="hero__dot" type="button" data-go="0" aria-label="Slide 1 of 10: Lamborghini Financial Services" aria-current="true"><span class="hero__dot-num">01</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
+                <li><button class="hero__dot" type="button" data-go="1" aria-label="Slide 2 of 10: Lamborghini Miami"><span class="hero__dot-num">02</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
+                <li><button class="hero__dot" type="button" data-go="2" aria-label="Slide 3 of 10: Temerario Spyder"><span class="hero__dot-num">03</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
+                <li><button class="hero__dot" type="button" data-go="3" aria-label="Slide 4 of 10: In the showroom"><span class="hero__dot-num">04</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
+                <li><button class="hero__dot" type="button" data-go="4" aria-label="Slide 5 of 10: Temerario"><span class="hero__dot-num">05</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
+                <li><button class="hero__dot" type="button" data-go="5" aria-label="Slide 6 of 10: Service and parts"><span class="hero__dot-num">06</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
+                <li><button class="hero__dot" type="button" data-go="6" aria-label="Slide 7 of 10: Prestige Imports"><span class="hero__dot-num">07</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
                 <li><button class="hero__dot" type="button" data-go="7" aria-label="Slide 8 of 10: Revuelto SV"><span class="hero__dot-num">08</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
                 <li><button class="hero__dot" type="button" data-go="8" aria-label="Slide 9 of 10: Urus SE Performante"><span class="hero__dot-num">09</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
                 <li><button class="hero__dot" type="button" data-go="9" aria-label="Slide 10 of 10: Lifestyle"><span class="hero__dot-num">10</span><span class="hero__dot-bar" aria-hidden="true"><span class="hero__dot-fill"></span></span></button></li>
